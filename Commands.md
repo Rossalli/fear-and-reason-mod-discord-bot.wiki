@@ -1,62 +1,70 @@
 **Testing fear:**
 
-*!fear n2d6 atribute d(optional)*
+``!fear n2d6 atribute d``
 
 where:
 n -> number dices to roll
 atribute -> your atribute
-d -> roll with modifier (-1)
+d(optional) -> roll with modifier (-1)
 
 **ex.** *!fear 1d6 3*
 
- <br> <br>
+ <br>
 
 **Testing reason:**
 
-*!reason n2d6 atribute d(optional)*
+``!reason n2d6 atribute d``
 
 where:
 n -> number dices to roll
 atribute -> your atribute
-d -> roll with modifier (-1)
+d(optional) -> roll with modifier (-1)
 
 **ex.** *!reason 2d6 3*
 
- <br> <br>
+ <br> 
 
 
 **Testing damage:**
 
-*!damage d*
+
+``!damage d
+``
 
 where:
 d -> your actual damage
 
 **ex.** *!damage 1*
 
- <br> <br>
+ <br> 
  
 **Testing insanity**
 
-*!isanity i*
+
+``!isanity i
+``
 
 i -> your actual insanity
 
 **ex.** *!insanity 1*
 
 
- <br> <br>
+ <br> 
  
 **Testing control**
 
-*!control*
+
+``!control
+``
 
 
- <br> <br>
+ <br> 
 
 **For help**
 
-*!sos cmd*
+
+``!sos cmd
+``
 
 where:
 
